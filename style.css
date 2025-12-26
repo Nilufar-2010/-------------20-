@@ -1,0 +1,97 @@
+.site-header {
+  display: flex;
+}
+.site-header-hed {
+  align-items: center;
+  margin-left: 200px;
+}
+.site-header-nav {
+  margin-left: 250px;
+}
+.site-header-btn {
+  margin-left: 201px;
+}
+.site-header-list {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+.site-header-link {
+  text-decoration: none;
+  color: #000000;
+}
+.site-header-btn {
+  padding: 16px;
+  background-color: #ffffff;
+  color: #ff7235;
+  border: 1px solid #ff7235;
+  border-radius: 8px;
+}
+
+.min-nav {
+  margin-left: 200px;
+}
+.min-nav-cls {
+  margin-left: 100px;
+}
+.min-nav-gap {
+  padding: bottom 140px;
+}
+.min-nav-btn {
+  margin-bottom: 100px;
+}
+.min-nav-img {
+  margin-left: 200px;
+}
+
+.min-nav-img {
+  align-items: center;
+  margin-right: 100px;
+}
+
+.min-nav-sit {
+  list-style: none;
+  gap: 50px;
+}
+.min-nav-link {
+  text-decoration: none;
+  margin-left: 40px;
+}
+.min-nav-sit {
+  padding-top:gfyfyh ;
+}
+.min-nav-gap {
+  padding-top: 10px;
+}
+.min-nav-btn {
+  margin-top: 10px;
+}
+.min-nav-img {
+  margin-top: 100px;
+}
+
+.min-nav-img {
+  margin-top: 100px;
+}
+.min-nav-sit {
+  padding-top:vjg ;
+}
+.min-nav-gap {
+  padding-top: 10px;
+}
+.min-nav-btn {
+  margin-top: 10px;
+}
+
+.min-nav-sit {
+  padding-top:100px ;
+}
+.min-nav-gap {
+  padding-top: 10px;
+}
+.min-nav-btn {
+  margin-top: 10px;
+}
+.min-nav-img {
+  margin-top: 100px;
+}
